@@ -1,0 +1,13 @@
+[
+  { "name": "Cricket", "icon": "GiCricketBat", "image": "https://images.unsplash.com/photo-1593766827228-8737b4534aa6?w=400" },
+  { "name": "Football", "icon": "FaFutbol", "image": "https://images.unsplash.com/photo-1614632537423-1e6c2e7e0aab?w=400" },
+  { "name": "Volleyball", "icon": "GiVolleyballBall", "image": "https://images.unsplash.com/photo-1592656094267-764a45160876?w=400" },
+  { "name": "Basketball", "icon": "FaBasketballBall", "image": "https://images.unsplash.com/photo-1518063319789-7217e6706b04?w=400" },
+  { "name": "Badminton", "icon": "GiShuttlecock", "image": "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=400" },
+  { "name": "Tennis", "icon": "FaTableTennis", "image": "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=400" },
+  { "name": "Running", "icon": "FaRunning", "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" },
+  { "name": "Gym Equipment", "icon": "GiWeightLiftingUp", "image": "https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?w=400" },
+  { "name": "Cycling", "icon": "FaBicycle", "image": "https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=400" },
+  { "name": "Swimming", "icon": "FaSwimmer", "image": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=400" },
+  { "name": "Fitness Accessories", "icon": "GiGymBag", "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400" }
+]
